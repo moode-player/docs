@@ -22,7 +22,7 @@ When a configuration file is invalid, you may see a message in the WebUI indicat
 
 IMAGE
 
-You can check whether a configuration is valid by selecting the configuration in the `File Management` section of the CamillaDSP Config screen. If the configuration is invalid, a red `X` is shown along with the reason.
+You can check whether a configuration is valid in the `Configurations` table of the `File management` section of the CamillaDSP Config screen. Each row shows a green check mark or a red `X`, and for an invalid configuration the reason is shown under its description. See also [CamillaDSP in moOde](camilladsp_in_moode.md).
 
 IMAGE
 
